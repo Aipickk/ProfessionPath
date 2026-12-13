@@ -1,0 +1,8 @@
+package-as: ProfessionPath
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+ignore:
+  - tools

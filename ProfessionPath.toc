@@ -1,0 +1,94 @@
+## Interface: 16001
+## Title: Profession Path
+## Title-frFR: Chemin des métiers
+## Notes: All 12 professions in one window: the current step of each, one shopping list with auction house prices, your alts' professions, recipes and cooldowns, and a search across every profession.
+## Notes-frFR: Les 12 métiers dans une seule fenêtre : l'étape actuelle de chacun, une seule liste de courses avec les prix de l'hôtel des ventes, les métiers, recettes et recharges de tes personnages, et une recherche dans tous les métiers.
+## Author: Aipickk
+## Version: 1.0.0
+## Category: Professions
+## Category-frFR: Métiers
+## IconTexture: Interface\AddOns\ProfessionPath\Media\Logo
+## SavedVariables: ProfessionPathDB
+## AddonCompartmentFunc: ProfessionPath_OnAddonCompartmentClick
+
+Bootstrap.lua
+Locales\enUS.lua
+Locales\frFR.lua
+Data\Alchemy\enUS.lua
+Data\Alchemy\frFR.lua
+Data\Alchemy\NamesFR.lua
+Data\Alchemy\Data.lua
+Data\Alchemy\CampData.lua
+Data\Blacksmithing\enUS.lua
+Data\Blacksmithing\frFR.lua
+Data\Blacksmithing\NamesFR.lua
+Data\Blacksmithing\Data.lua
+Data\Blacksmithing\CampData.lua
+Data\Enchanting\enUS.lua
+Data\Enchanting\frFR.lua
+Data\Enchanting\NamesFR.lua
+Data\Enchanting\Data.lua
+Data\Enchanting\CampData.lua
+Data\Engineering\enUS.lua
+Data\Engineering\frFR.lua
+Data\Engineering\NamesFR.lua
+Data\Engineering\Data.lua
+Data\Engineering\Schematics.lua
+Data\Engineering\CampData.lua
+Data\Leatherworking\enUS.lua
+Data\Leatherworking\frFR.lua
+Data\Leatherworking\NamesFR.lua
+Data\Leatherworking\Data.lua
+Data\Leatherworking\Patterns.lua
+Data\Leatherworking\CampData.lua
+Data\Tailoring\enUS.lua
+Data\Tailoring\frFR.lua
+Data\Tailoring\NamesFR.lua
+Data\Tailoring\Data.lua
+Data\Tailoring\CampData.lua
+Data\Herbalism\enUS.lua
+Data\Herbalism\frFR.lua
+Data\Herbalism\NamesFR.lua
+Data\Herbalism\Data.lua
+Data\Herbalism\Items.lua
+Data\Herbalism\Herbs.lua
+Data\Mining\enUS.lua
+Data\Mining\frFR.lua
+Data\Mining\NamesFR.lua
+Data\Mining\Data.lua
+Data\Mining\Items.lua
+Data\Mining\Veins.lua
+Data\Skinning\enUS.lua
+Data\Skinning\frFR.lua
+Data\Skinning\NamesFR.lua
+Data\Skinning\MobNamesFR.lua
+Data\Skinning\Data.lua
+Data\Skinning\Items.lua
+Data\Skinning\Materials.lua
+Data\Cooking\enUS.lua
+Data\Cooking\frFR.lua
+Data\Cooking\NamesFR.lua
+Data\Cooking\Data.lua
+Data\Cooking\Dishes.lua
+Data\Cooking\CampData.lua
+Data\FirstAid\enUS.lua
+Data\FirstAid\frFR.lua
+Data\FirstAid\NamesFR.lua
+Data\FirstAid\Data.lua
+Data\FirstAid\CampData.lua
+Data\Fishing\enUS.lua
+Data\Fishing\frFR.lua
+Data\Fishing\NamesFR.lua
+Data\Fishing\Data.lua
+Data\Fishing\Items.lua
+Data\Fishing\Catches.lua
+Professions.lua
+Sources.lua
+Reputation.lua
+Camp.lua
+Core.lua
+Search.lua
+Prices.lua
+Theme.lua
+UI.lua
+Options.lua
