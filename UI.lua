@@ -527,11 +527,13 @@ end
 -- Overview card of one profession.
 local function OverviewRow(parent, width)
     local row = CardRow(parent, width)
+    -- Bar right under the name, text under the bar (they overlapped in
+    -- the first test in game).
     row.bar = Bar(row, 4, C.skillBar)
-    row.bar:SetPoint("BOTTOMLEFT", row.icon, "BOTTOMRIGHT", 8, -12)
+    row.bar:SetPoint("TOPLEFT", row.name, "BOTTOMLEFT", 0, -5)
     row.bar:SetWidth(width - 46)
     row.body:ClearAllPoints()
-    row.body:SetPoint("TOPLEFT", row.name, "BOTTOMLEFT", 0, -12)
+    row.body:SetPoint("TOPLEFT", row.bar, "BOTTOMLEFT", 0, -6)
     row:SetScript("OnMouseUp", function(self)
         if self.key then
             ns.db.sel = self.key
@@ -578,7 +580,7 @@ local function RefreshOverview()
             lines[#lines + 1] = L["OV_ASSISTANT"]
         end
         row.body:SetText(table.concat(lines, "\n"))
-        y = LayoutCardRow(row, y, 9)
+        y = LayoutCardRow(row, y, 12)
     end
     for i = #mine + 1, #list.rows do
         list.rows[i]:Hide()
