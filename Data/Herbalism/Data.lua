@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Herbalism")
--- Copied without changes from HerbalismAssistant 1.1.3 (Data.lua): do not edit here.
+-- Copied without changes from HerbalismAssistant 1.2.0 (Data.lua): do not edit here.
 
 local FR = GetLocale() == "frFR"
 
@@ -11,9 +11,9 @@ end
 ns.N = N
 
 -- Leveling route from 1 to 300 by gathering herbs. Steps 1 to 225 follow
--- Wowhead's Herbalism guide for WoW Forever (updated 8 December 2026);
+-- Wowhead's Herbalism guide for WoW Forever (updated 12 December 2026);
 -- the zones from 225 to 300 come from the number of herbs on Wowhead's
--- maps.
+-- maps (the guide's herb table goes up to 300 but its route stops at 225).
 --   min, max : skill range of the step
 --   zones    : area IDs where to gather, by faction (A, H) and for everyone (N)
 --   label    : text key used before the zone list
@@ -97,12 +97,17 @@ ns.HERB_ITEMS = {
     { item = 11151,  kind = "enchant", boost = 2, level = 1,  enchanting = 145 },    -- Formula: Enchant Gloves - Herbalism
     { item = 11205,  kind = "enchant", boost = 5, level = 1,  enchanting = 225 },    -- Formula: Enchant Gloves - Advanced Herbalism
     { item = 274424, kind = "enchant", level = 1,  enchanting = 295, note = "NOTE_LOTUS_CLAW" }, -- Formula: Enchant Gloves - Lotus Claw
+    { item = 248822, kind = "other",   level = 1,  note = "NOTE_DEATH_LOTUS" },       -- Death Lotus (for Lotus Claw)
     { item = 10841,  kind = "food",    boost = 15, level = 1, note = "NOTE_TEA" }, -- Goldthorn Tea
     { item = 247841, kind = "other",   level = 1,  note = "NOTE_WILD_HARVEST" },      -- Wild Harvest
     { item = 279962, kind = "camp",    min = 20 },                                   -- Incense Candle
     { item = 273106, kind = "camp",    min = 140 },                                  -- Blueprint: Greenhouse
     { item = 273120, kind = "camp",    min = 300 },                                  -- Blueprint: Seed Hybridizer
 }
+
+-- Herbalism bonuses stack up to +25 (Wowhead guide, 12 December 2026): the
+-- best gloves (+5), the best gloves enchantment (+5) and Goldthorn Tea (+15).
+ns.MAX_BONUS = 25
 
 ns.MAX_SKILL = 300
 ns.SKILL_LINE = 182

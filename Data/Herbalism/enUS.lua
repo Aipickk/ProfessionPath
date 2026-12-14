@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Herbalism")
--- Copied without changes from HerbalismAssistant 1.1.3 (Locales/enUS.lua): do not edit here.
+-- Copied without changes from HerbalismAssistant 1.2.0 (Locales/enUS.lua): do not edit here.
 
 -- English strings. They are also the fallback for every other language.
 local L = {}
@@ -41,6 +41,12 @@ L["FROM_TRAINER"] = "Taught by Herbalism trainers"
 L["MADE_BY_LEATHERWORKERS"] = "Made by leatherworkers (Leatherworking 110)"
 L["TEA_SOURCE"] = "Made by cooks (Cooking 215); Wowhead does not say yet where the recipe comes from"
 L["NOTE_LOTUS_CLAW"] = "small chance of a Death Lotus when you gather a herb in Mount Hyjal"
+L["NOTE_HYJAL_LOTUS"] = "New herb of Forever, in Mount Hyjal. It can also give a Death Lotus: there is no Death Lotus node."
+L["NOTE_DEATH_LOTUS"] = "rare herb of Mount Hyjal, needed for the Lotus Claw enchantment and the new flasks"
+L["DEATH_LOTUS_SOURCE"] = "47 g 50 s at this vendor (78.2 51.8). No node of its own: gathered from Demonsage (6.8%%) and Marefoil (6.3%%) in Mount Hyjal, and the Lotus Claw enchantment gives a small chance on any herb there. Also found in %s and %s."
+L["LOTUS_CLAW_COST"] = "Costs 10 %s; needs Honored with Barkskin Burrow"
+L["NOTE_TAUREN"] = "Tauren: in Forever, Cultivation no longer adds +15 Herbalism. It grows a copy of a nearby herb that you can gather even without the skill it needs (3 sec cast, 15 min cooldown)."
+L["GEAR_STACK"] = "Herbalism bonuses stack up to +%d: the best gloves (+5), the best gloves enchantment (+5) and Goldthorn Tea (+15)."
 L["TRAINERS"] = "Herbalism trainers: %s"
 L["RANK_HINT"] = "Train %s at a Herbalism trainer: your skill can go up to %d."
 L["RANK_APPRENTICE"] = "Apprentice"

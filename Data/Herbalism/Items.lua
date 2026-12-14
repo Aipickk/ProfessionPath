@@ -1,9 +1,9 @@
 local _, PP = ...
 local ns = PP.Profession("Herbalism")
--- Copied without changes from HerbalismAssistant 1.1.3 (Items.lua): do not edit here.
+-- Copied without changes from HerbalismAssistant 1.2.0 (Items.lua): do not edit here.
 
 -- Where to get each Herbalism item, from Wowhead's WoW Forever database
--- (1 December 2026). Same format as the other Aipickk profession addons
+-- (1 December 2026; Lotus Claw and Death Lotus: 15 December 2026). Same format as the other Aipickk profession addons
 -- (see Sources.lua):
 --   vendors : { name, { area IDs }, faction }
 --   drops   : { name, { area IDs }, "level" }
@@ -35,7 +35,17 @@ local data = {
         { "Mire Lord", { 8 }, "42" },
     }, dropCount = 5 },
     -- Formula: Enchant Gloves - Lotus Claw (Enchanting 295).
-    [274424] = { vendors = { { "Dala Fairmaw", { 616 }, "AH" } } },
+    -- Needs Honored with Barkskin Burrow, costs 10 Deadwood Tribal Beads
+    -- (item 263439). Wowhead, 15 December 2026.
+    [274424] = { vendors = { { "Dala Fairmaw", { 616 }, "AH" } },
+        note = "LOTUS_CLAW_COST", noteItems = { 263439 } },
+    -- Death Lotus: no node of its own. Gathered from Demonsage (6.8%) and
+    -- Marefoil (6.3%) in Mount Hyjal; Mister Graphed (Agent of the Black
+    -- Market, Riverglades 78.2 51.8) sells it for 47 g 50 s; also in the
+    -- Undermine Satchel (271994) and the Damaged Undermine Supply Crate
+    -- (293714). Wowhead, 15 December 2026.
+    [248822] = { vendors = { { "Mister Graphed", { 16591 }, "AH" } },
+        note = "DEATH_LOTUS_SOURCE", noteItems = { 271994, 293714 } },
     -- Goldthorn Tea (+15): Cooking 215; Wowhead does not give the source of
     -- the recipe yet.
     [10841] = { note = "TEA_SOURCE" },

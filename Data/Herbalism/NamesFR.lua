@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Herbalism")
--- Copied without changes from HerbalismAssistant 1.1.3 (Locales/NamesFR.lua): do not edit here.
+-- Copied without changes from HerbalismAssistant 1.2.0 (Locales/NamesFR.lua): do not edit here.
 
 if GetLocale() ~= "frFR" then return end
 
@@ -17,6 +17,7 @@ ns.NAMES_FR = {
     ["Crazed Ancient"] = "Ancien affolé",
     ["Cylania Rootstalker"] = "Cylania Traqueracine",
     ["Dala Fairmaw"] = "Dala Clairegueule",
+    ["Mister Graphed"] = "Monsieur Graph",
     ["Dig Rat Stew"] = "Brouet de rat",
     ["Eleyna Duskbreeze"] = "Eleyna Vespebrise",
     ["Emrys Flintbeard"] = "Emrys Barbe-de-silex",

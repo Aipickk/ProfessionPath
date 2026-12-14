@@ -37,7 +37,7 @@ If another addon also uses `/pp`, use `/ppath`.
 
 - Log in once on each character with Profession Path installed so it appears in the Alts tab. Its recipes are counted when you open its profession window, and a cooldown shows after the first use of the craft.
 - The bank is only counted after you have opened it once (it is then remembered for each character).
-- The routes, recipes and sources are the ones of the assistants, copied without changes: Alchemy Assistant 1.1.2, Blacksmithing Assistant 1.2.2, Enchanting Assistant 1.3.0, Engineering Assistant 1.5.2, Leatherworking Assistant 1.7.2, Tailoring Assistant 1.2.3, Herbalism Assistant 1.1.3, Mining Assistant 1.2.3, Skinning Assistant 1.1.9, Cooking Assistant 1.4.2, First Aid Assistant 1.4.2 and Fishing Assistant 1.5.2. They come from Wowhead's WoW Forever guides and database (November and December 2026).
+- The routes, recipes and sources are the ones of the assistants, copied without changes: Alchemy Assistant 1.1.3, Blacksmithing Assistant 1.2.2, Enchanting Assistant 1.3.0, Engineering Assistant 1.5.2, Leatherworking Assistant 1.7.2, Tailoring Assistant 1.2.3, Herbalism Assistant 1.2.0, Mining Assistant 1.2.3, Skinning Assistant 1.1.10, Cooking Assistant 1.4.2, First Aid Assistant 1.4.2 and Fishing Assistant 1.5.2. They come from Wowhead's WoW Forever guides and database (November and December 2026).
 - The gathering professions show their route and where to gather; the node maps stay in Herbalism, Mining and Fishing Assistant.
 
 ## License
@@ -93,7 +93,7 @@ Si un autre addon utilise aussi `/pp`, utilise `/ppath`.
 
 - Connecte-toi une fois sur chaque personnage avec le Chemin des métiers installé pour qu'il apparaisse dans l'onglet Persos. Ses recettes sont comptées quand tu ouvres sa fenêtre de métier, et une recharge apparaît après la première utilisation de la fabrication.
 - La banque n'est comptée qu'après l'avoir ouverte une fois (elle est ensuite retenue pour chaque personnage).
-- Les routes, les recettes et les sources sont celles des assistants, copiées sans changement : Assistant Alchimie 1.1.2, Assistant Forge 1.2.2, Assistant Enchantement 1.3.0, Assistant Ingénierie 1.5.2, Assistant Travail du cuir 1.7.2, Assistant Couture 1.2.3, Assistant Herboristerie 1.1.3, Assistant Minage 1.2.3, Assistant Dépeçage 1.1.9, Assistant Cuisine 1.4.2, Assistant Secourisme 1.4.2 et Assistant Pêche 1.5.2. Elles viennent des guides et de la base WoW Forever de Wowhead (novembre et décembre 2026).
+- Les routes, les recettes et les sources sont celles des assistants, copiées sans changement : Assistant Alchimie 1.1.3, Assistant Forge 1.2.2, Assistant Enchantement 1.3.0, Assistant Ingénierie 1.5.2, Assistant Travail du cuir 1.7.2, Assistant Couture 1.2.3, Assistant Herboristerie 1.2.0, Assistant Minage 1.2.3, Assistant Dépeçage 1.1.10, Assistant Cuisine 1.4.2, Assistant Secourisme 1.4.2 et Assistant Pêche 1.5.2. Elles viennent des guides et de la base WoW Forever de Wowhead (novembre et décembre 2026).
 - Les métiers de récolte affichent leur route et où récolter ; les cartes des points de récolte restent dans les assistants Herboristerie, Minage et Pêche.
 
 ## Licence

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Herbalism (data of Herbalism Assistant 1.2.0): the Death Lotus and where to get it (Demonsage and Marefoil in Mount Hyjal, Mister Graphed in Riverglades for 47 g 50 s, Undermine satchels and crates), the price and reputation of the Lotus Claw formula (10 Deadwood Tribal Beads, Honored with Barkskin Burrow), and Demonsage and Marefoil updated (loot and where they grow in Mount Hyjal).
+- Search: the notes that name items (Lotus Claw, Death Lotus) now show the names of these items.
+
 ## 1.0.1
 
 - Alchemy (data of Alchemy Assistant 1.1.3): reagents updated for Blizzard's 11 December 2026 hotfixes. 26 recipes ask for fewer herbs (the four flasks: 20 main herbs instead of 30 and 6 instead of 10 for the second one), five elixirs and potions use a Crystal Vial instead of an Imbued Vial, and the Superior Mana Potions of the 260-270 step need 10 Sungrass and 10 Blindweed instead of 20.
@@ -16,6 +21,16 @@
 - Follows the profession window without ever piling up with the profession assistants.
 
 ---
+
+## 1.0.2 (français)
+
+- Herboristerie (données de l'Assistant Herboristerie 1.2.0) : le Lotus mortifère et où l'obtenir (Sauge démoniaque et Hantefeuille au mont Hyjal, Monsieur Graph aux Rives Claires pour 47 po 50 pa, sacoches et caisses de Terremine), le prix et la réputation de la formule Griffe du lotus (10 Perles tribales mort-bois, Honoré auprès du Terrier des Peau-d'écorce), et la Sauge démoniaque et l'Hantefeuille mises à jour (ce qu'elles donnent et où elles poussent au mont Hyjal).
+- Recherche : les remarques qui citent des objets (Griffe du lotus, Lotus mortifère) affichent maintenant le nom de ces objets.
+
+## 1.0.1 (français)
+
+- Alchimie (données de l'Assistant Alchimie 1.1.3) : composants mis à jour avec les correctifs de Blizzard du 11 décembre 2026. 26 recettes demandent moins d'herbes (les quatre flacons : 20 herbes principales au lieu de 30, et 6 au lieu de 10 pour la deuxième), cinq élixirs et potions changent de fiole, et les potions de l'étape 260-270 demandent 10 de chaque herbe au lieu de 20.
+- Dépeçage (données de l'Assistant Dépeçage 1.1.10) : deux monstres de plus où dépecer, à Féralas (225-250) et au cratère d'Un'Goro (250-300).
 
 ## 1.0.0 (français)
 

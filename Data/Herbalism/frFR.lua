@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Herbalism")
--- Copied without changes from HerbalismAssistant 1.1.3 (Locales/frFR.lua): do not edit here.
+-- Copied without changes from HerbalismAssistant 1.2.0 (Locales/frFR.lua): do not edit here.
 
 if GetLocale() ~= "frFR" then return end
 
@@ -42,6 +42,12 @@ L["FROM_TRAINER"] = "Appris chez les maîtres d'Herboristerie"
 L["MADE_BY_LEATHERWORKERS"] = "Fabriqué par les travailleurs du cuir (Travail du cuir 110)"
 L["TEA_SOURCE"] = "Fabriqué par les cuisiniers (Cuisine 215) ; Wowhead ne dit pas encore d'où vient la recette"
 L["NOTE_LOTUS_CLAW"] = "petite chance d'obtenir un Lotus mortifère en cueillant une herbe au mont Hyjal"
+L["NOTE_HYJAL_LOTUS"] = "Nouvelle herbe de Forever, au mont Hyjal. Elle peut aussi donner un Lotus mortifère : il n'existe pas de Lotus mortifère à cueillir."
+L["NOTE_DEATH_LOTUS"] = "herbe rare du mont Hyjal, pour l'enchantement Griffe du lotus et les nouveaux flacons"
+L["DEATH_LOTUS_SOURCE"] = "47 po 50 pa chez ce vendeur (78,2 51,8). Pas de point de récolte à lui : il vient des herbes Sauge démoniaque (6,8 %%) et Hantefeuille (6,3 %%) au mont Hyjal, et l'enchantement Griffe du lotus donne une petite chance sur toutes les herbes de la zone. On le trouve aussi dans %s et %s."
+L["LOTUS_CLAW_COST"] = "Coûte 10 %s ; demande Honoré auprès du Terrier des Peau-d'écorce"
+L["NOTE_TAUREN"] = "Tauren : dans Forever, Culture ne donne plus +15 en Herboristerie. Elle fait pousser une copie d'une herbe proche, que tu peux cueillir même sans la compétence demandée (3 s d'incantation, 15 min de recharge)."
+L["GEAR_STACK"] = "Les bonus d'Herboristerie se cumulent jusqu'à +%d : les meilleurs gants (+5), le meilleur enchantement de gants (+5) et le Thé de dorépine (+15)."
 L["TRAINERS"] = "Maîtres d'Herboristerie : %s"
 L["RANK_HINT"] = "Apprends le rang %s chez un maître d'Herboristerie : ta compétence pourra monter jusqu'à %d."
 L["RANK_APPRENTICE"] = "Apprenti"

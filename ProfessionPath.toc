@@ -4,7 +4,7 @@
 ## Notes: All 12 professions in one window: the current step of each, one shopping list with auction house prices, your alts' professions, recipes and cooldowns, and a search across every profession.
 ## Notes-frFR: Les 12 métiers dans une seule fenêtre : l'étape actuelle de chacun, une seule liste de courses avec les prix de l'hôtel des ventes, les métiers, recettes et recharges de tes personnages, et une recherche dans tous les métiers.
 ## Author: Aipickk
-## Version: 1.0.1
+## Version: 1.0.2
 ## Category: Professions
 ## Category-frFR: Métiers
 ## IconTexture: Interface\AddOns\ProfessionPath\Media\Logo
