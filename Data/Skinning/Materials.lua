@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Skinning")
--- Copied without changes from SkinningAssistant 1.1.9 (Materials.lua): do not edit here.
+-- Copied without changes from SkinningAssistant 1.1.10 (Materials.lua): do not edit here.
 
 -- Skinning data from the "Skinned from" tab of every leather, hide and
 -- scale item page of Wowhead's WoW Forever database (29 November 2026).
@@ -294,6 +294,7 @@ ns.MOBS = {
     [5300] = { "Frayfeather Hippogryph", 357, 43, 44, 0 },
     [5304] = { "Frayfeather Stagwing", 357, 44, 45, 0 },
     [5305] = { "Frayfeather Skystormer", 357, 45, 46, 0 },
+    [5306] = { "Frayfeather Patriarch", 357, 46, 47, 0 },
     [5317] = { "Jademir Oracle", 357, 61, 61, 1 },
     [5319] = { "Jademir Tree Warder", 357, 60, 60, 1 },
     [5320] = { "Jademir Boughguard", 357, 62, 62, 1 },
@@ -327,6 +328,7 @@ ns.MOBS = {
     [6500] = { "Tyrant Devilsaur", 490, 54, 55, 1 },
     [6505] = { "Ravasaur", 490, 48, 49, 0 },
     [6506] = { "Ravasaur Runner", 490, 49, 50, 0 },
+    [6507] = { "Ravasaur Hunter", 490, 49, 50, 0 },
     [6508] = { "Venomhide Ravasaur", 490, 50, 51, 0 },
     [6513] = { "Un'Goro Stomper", 490, 51, 52, 0 },
     [6514] = { "Un'Goro Gorilla", 490, 50, 51, 0 },

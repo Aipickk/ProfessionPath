@@ -1,9 +1,11 @@
 local _, PP = ...
 local ns = PP.Profession("Alchemy")
--- Copied without changes from AlchemyAssistant 1.1.2 (Data.lua): do not edit here.
+-- Copied without changes from AlchemyAssistant 1.1.3 (Data.lua): do not edit here.
 
 -- Leveling route from 1 to 300, taken from Wowhead's WoW Forever Alchemy
 -- leveling guide ("Tried & Tested in Forever", updated 3 November 2026).
+-- The 260-270 step uses the Superior Mana Potion reagents of the
+-- 11 December 2026 hotfixes (1 Sungrass and 1 Blindweed per potion).
 -- Every step uses game IDs, never names, so the client shows each recipe
 -- and material in the player's own language.
 --   min, max   : skill range covered by the step
@@ -41,13 +43,13 @@ ns.STEPS = {
     { min = 240, max = 260, spell = 11460,   product = 9154,   crafts = 23, source = "trainer",
       mats = { { 8836, 23 }, { 8925, 23 } } },                      -- Draught of Detect Undead
     { min = 260, max = 270, spell = 17553,   product = 13443,  crafts = 10, source = "vendor", recipeItem = 13477,
-      mats = { { 8838, 20 }, { 8839, 20 }, { 8925, 10 } } },        -- Superior Mana Potion
+      mats = { { 8838, 10 }, { 8839, 10 }, { 8925, 10 } } },        -- Superior Mana Potion
     { min = 270, max = 300, spell = 1231583, product = 241650, crafts = 31, source = "special", note = "SPECIAL_NOTE",
       mats = { { 8925, 31 }, { 13466, 31 }, { 730, 31 } } },        -- Major Discolored Healing Potion
 }
 
--- Every Alchemy recipe in WoW Forever (Wowhead, 1 December 2026), in skill
--- order. "skill" is the skill needed to learn it (the recipe item's
+-- Every Alchemy recipe in WoW Forever (Wowhead, 1 December 2026, with the
+-- reagent changes of Blizzard's 11 December 2026 hotfixes), in skill order. "skill" is the skill needed to learn it (the recipe item's
 -- requirement when it is learned from an item).
 --   source : "known" (from the start), "trainer", "item" (see ns.SOURCES),
 --            "special" (Odd Child / Apothecary Renferrel) or "unknown"
@@ -113,14 +115,14 @@ ns.RECIPES = {
     { spell = 1250798, product = 250349, skill = 150, source = "item", item = 250385, mats = { { 3355, 3 }, { 3821, 1 }, { 3372, 1 } } }, -- Elixir of Strength
     { spell = 6624, product = 5634, skill = 150, source = "item", item = 5642, mats = { { 6370, 2 }, { 3820, 1 }, { 3372, 1 } } }, -- Free Action Potion
     { spell = 3452, product = 3827, skill = 160, source = "trainer", mats = { { 3820, 1 }, { 3356, 1 }, { 3372, 1 } } }, -- Mana Potion
-    { spell = 1250796, product = 250347, skill = 165, source = "item", item = 250383, mats = { { 8836, 3 }, { 8831, 2 }, { 8925, 1 } } }, -- Elixir of Greater Spirit
+    { spell = 1250796, product = 250347, skill = 165, source = "item", item = 250383, mats = { { 8836, 2 }, { 8831, 2 }, { 8925, 1 } } }, -- Elixir of Greater Spirit
     { spell = 7257, product = 6049, skill = 165, source = "item", item = 6055, mats = { { 4402, 1 }, { 6371, 1 }, { 3372, 1 } } }, -- Fire Protection Potion
     { spell = 3448, product = 3823, skill = 165, source = "trainer", mats = { { 3818, 1 }, { 3355, 1 }, { 3372, 1 } } }, -- Lesser Invisibility Potion
     { spell = 3449, product = 3824, skill = 165, source = "item", item = 6068, mats = { { 3818, 4 }, { 3369, 4 }, { 3372, 1 } }, makes = 2 }, -- Shadow Oil
     { spell = 3450, product = 3825, skill = 175, source = "trainer", mats = { { 3355, 1 }, { 3821, 1 }, { 3372, 1 } } }, -- Elixir of Lesser Fortitude
     { spell = 6618, product = 5633, skill = 175, source = "item", item = 5643, mats = { { 5637, 1 }, { 3356, 1 }, { 3372, 1 } } }, -- Great Rage Potion
     { spell = 1244647, product = 247241, skill = 175, source = "special", mats = { { 3372, 1 }, { 3356, 1 }, { 730, 1 } } }, -- Greater Discolored Healing Potion
-    { spell = 1250790, product = 250341, skill = 175, source = "item", item = 250377, mats = { { 8839, 3 }, { 8836, 2 }, { 8925, 1 } } }, -- Greater Mageblood Elixir
+    { spell = 1250790, product = 250341, skill = 175, source = "item", item = 250377, mats = { { 8839, 2 }, { 8836, 1 }, { 8925, 1 } } }, -- Greater Mageblood Elixir
     { spell = 1251744, product = 250947, skill = 180, source = "item", item = 250991, mats = { { 8836, 2 }, { 8831, 1 }, { 8925, 1 } } }, -- Greater Mender's Potion
     { spell = 3451, product = 3826, skill = 180, source = "item", item = 3831, mats = { { 3357, 1 }, { 2453, 1 }, { 3372, 1 } } }, -- Troll's Blood Elixir
     { spell = 11449, product = 8949, skill = 185, source = "trainer", mats = { { 3820, 1 }, { 3821, 1 }, { 3372, 1 } } }, -- Elixir of Agility
@@ -131,10 +133,10 @@ ns.RECIPES = {
     { spell = 7259, product = 6052, skill = 190, source = "item", item = 6057, mats = { { 3357, 1 }, { 3820, 1 }, { 3372, 1 } } }, -- Nature Protection Potion
     { spell = 3453, product = 3828, skill = 195, source = "item", item = 3832, mats = { { 3358, 1 }, { 3818, 1 }, { 3372, 1 } } }, -- Draught of Detect Lesser Invisibility
     { spell = 11450, product = 8951, skill = 195, source = "trainer", mats = { { 3355, 1 }, { 3821, 1 }, { 3372, 1 } } }, -- Elixir of Defense
-    { spell = 1250782, product = 250333, skill = 195, source = "item", item = 250369, mats = { { 8836, 3 }, { 8831, 1 }, { 8925, 1 } } }, -- Greater Cleric's Elixir
+    { spell = 1250782, product = 250333, skill = 195, source = "item", item = 250369, mats = { { 8836, 2 }, { 8831, 1 }, { 8925, 1 } } }, -- Greater Cleric's Elixir
     { spell = 1250776, product = 250327, skill = 195, source = "item", item = 250363, mats = { { 3818, 2 }, { 3821, 2 }, { 3372, 1 } } }, -- Potion of Predatory Senses
     { spell = 12609, product = 10592, skill = 200, source = "trainer", mats = { { 3821, 1 }, { 3818, 1 }, { 3372, 1 } } }, -- Catseye Draught
-    { spell = 1250784, product = 250335, skill = 200, source = "item", item = 250371, mats = { { 8838, 4 }, { 8925, 1 } } }, -- Elixir of Greater Fortitude
+    { spell = 1250784, product = 250335, skill = 200, source = "item", item = 250371, mats = { { 8838, 3 }, { 8925, 1 } } }, -- Elixir of Greater Fortitude
     { spell = 3454, product = 3829, skill = 200, source = "item", item = 14634, mats = { { 3358, 4 }, { 3819, 2 }, { 3372, 1 } }, makes = 2 }, -- Frost Oil
     { spell = 11448, product = 6149, skill = 205, source = "trainer", mats = { { 3358, 1 }, { 3821, 1 }, { 3372, 1 } } }, -- Greater Mana Potion
     { spell = 11451, product = 8956, skill = 205, source = "trainer", mats = { { 4625, 1 }, { 3821, 1 }, { 8925, 1 } } }, -- Oil of Immolation
@@ -163,25 +165,25 @@ ns.RECIPES = {
     { spell = 1251751, product = 250953, skill = 245, source = "item", item = 250997, mats = { { 13465, 2 }, { 4625, 2 }, { 8925, 1 } } }, -- Dragonfire Potion
     { spell = 11472, product = 9206, skill = 245, source = "item", item = 9298, mats = { { 8838, 1 }, { 8846, 1 }, { 8925, 1 } } }, -- Elixir of Greater Strength
     { spell = 11473, product = 9210, skill = 245, source = "item", item = 9302, mats = { { 8845, 2 }, { 4342, 1 }, { 8925, 1 } }, makes = 2 }, -- Ghost Dye
-    { spell = 1244421, product = 246948, skill = 250, source = "item", item = 236754, mats = { { 3819, 4 }, { 8846, 2 }, { 3372, 1 } } }, -- Distilled Firewater
+    { spell = 1244421, product = 246948, skill = 250, source = "item", item = 236754, mats = { { 3819, 4 }, { 8846, 1 }, { 3372, 1 } } }, -- Distilled Firewater
     { spell = 11478, product = 9233, skill = 250, source = "trainer", mats = { { 8846, 2 }, { 8925, 1 } } }, -- Draught of Detect Demon
     { spell = 26277, product = 21546, skill = 250, source = "item", item = 21547, mats = { { 6371, 3 }, { 4625, 3 }, { 8925, 1 } } }, -- Elixir of Holy Power
-    { spell = 11476, product = 9264, skill = 250, source = "item", item = 9301, mats = { { 8845, 3 }, { 8925, 1 } } }, -- Elixir of Shadow Power
-    { spell = 1250778, product = 250329, skill = 250, source = "item", item = 250365, mats = { { 13464, 2 }, { 8838, 4 }, { 8925, 1 } } }, -- Elixir of the Phalanx
+    { spell = 11476, product = 9264, skill = 250, source = "item", item = 9301, mats = { { 8845, 2 }, { 8925, 1 } } }, -- Elixir of Shadow Power
+    { spell = 1250778, product = 250329, skill = 250, source = "item", item = 250365, mats = { { 13464, 2 }, { 8838, 2 }, { 8925, 1 } } }, -- Elixir of the Phalanx
     { spell = 3175, product = 3387, skill = 250, source = "item", item = 3395, mats = { { 8839, 2 }, { 8845, 1 }, { 8925, 1 } } }, -- Limited Invulnerability Potion
     { spell = 1231583, product = 241650, skill = 250, source = "special", mats = { { 8925, 1 }, { 13466, 1 }, { 730, 1 } } }, -- Major Discolored Healing Potion
     { spell = 11477, product = 9224, skill = 250, source = "item", item = 9300, mats = { { 8846, 1 }, { 8845, 1 }, { 8925, 1 } } }, -- Potion of Demon Slaying
     { spell = 17551, product = 13423, skill = 250, source = "trainer", mats = { { 13422, 1 }, { 3372, 1 } }, makes = 2 }, -- Stonescale Oil
-    { spell = 17552, product = 13442, skill = 255, source = "item", item = 13476, mats = { { 8846, 3 }, { 8925, 1 } } }, -- Mighty Rage Potion
-    { spell = 17553, product = 13443, skill = 260, source = "item", item = 13477, mats = { { 8838, 2 }, { 8839, 2 }, { 8925, 1 } } }, -- Superior Mana Potion
+    { spell = 17552, product = 13442, skill = 255, source = "item", item = 13476, mats = { { 8846, 2 }, { 8925, 1 } } }, -- Mighty Rage Potion
+    { spell = 17553, product = 13443, skill = 260, source = "item", item = 13477, mats = { { 8838, 1 }, { 8839, 1 }, { 8925, 1 } } }, -- Superior Mana Potion
     { spell = 1251749, product = 250951, skill = 265, source = "item", item = 250995, mats = { { 8845, 2 }, { 3369, 2 }, { 8925, 1 } } }, -- Caustic Smog Potion
     { spell = 17554, product = 13445, skill = 265, source = "item", item = 13478, mats = { { 13423, 2 }, { 8838, 1 }, { 8925, 1 } } }, -- Elixir of Greater Defense
     { spell = 17555, product = 13447, skill = 270, source = "item", item = 13479, mats = { { 13463, 1 }, { 13466, 2 }, { 8925, 1 } } }, -- Elixir of the Sages
     { spell = 17557, product = 13453, skill = 275, source = "item", item = 13481, mats = { { 8846, 2 }, { 13466, 2 }, { 8925, 1 } } }, -- Elixir of Brute Force
-    { spell = 1250777, product = 250328, skill = 275, source = "item", item = 250364, mats = { { 13463, 3 }, { 8846, 2 }, { 8925, 1 } } }, -- Elixir of Cunning
-    { spell = 1250799, product = 250350, skill = 275, source = "item", item = 250386, mats = { { 8846, 3 }, { 8845, 1 }, { 8925, 1 } } }, -- Elixir of Ferocity
-    { spell = 1250787, product = 250338, skill = 275, source = "item", item = 250374, mats = { { 13463, 4 }, { 13464, 2 }, { 18256, 1 } } }, -- Elixir of Sages
-    { spell = 1250797, product = 250348, skill = 275, source = "item", item = 250384, mats = { { 13463, 3 }, { 8846, 1 }, { 8925, 1 } } }, -- Elixir of the Whale
+    { spell = 1250777, product = 250328, skill = 275, source = "item", item = 250364, mats = { { 13463, 3 }, { 8846, 1 }, { 8925, 1 } } }, -- Elixir of Cunning
+    { spell = 1250799, product = 250350, skill = 275, source = "item", item = 250386, mats = { { 8846, 2 }, { 8845, 1 }, { 8925, 1 } } }, -- Elixir of Ferocity
+    { spell = 1250787, product = 250338, skill = 275, source = "item", item = 250374, mats = { { 13463, 3 }, { 13464, 2 }, { 8925, 1 } } }, -- Elixir of Sages
+    { spell = 1250797, product = 250348, skill = 275, source = "item", item = 250384, mats = { { 13463, 2 }, { 8846, 1 }, { 8925, 1 } } }, -- Elixir of the Whale
     { spell = 24366, product = 20002, skill = 275, source = "item", item = 20012, mats = { { 13463, 2 }, { 13464, 1 }, { 8925, 1 } } }, -- Greater Dreamless Sleep Potion
     { spell = 24365, product = 20007, skill = 275, source = "item", item = 20011, mats = { { 13463, 1 }, { 13466, 2 }, { 8925, 1 } } }, -- Mageblood Elixir
     { spell = 1251748, product = 250950, skill = 275, source = "item", item = 250994, mats = { { 8846, 3 }, { 13466, 2 }, { 8925, 1 } } }, -- Potion of Venomous Blood
@@ -196,37 +198,37 @@ ns.RECIPES = {
     { spell = 17562, product = 7082, skill = 275, source = "item", item = 13485, mats = { { 7080, 1 } } }, -- Transmute: Water to Air
     { spell = 17564, product = 12808, skill = 275, source = "item", item = 13487, mats = { { 7080, 1 } } }, -- Transmute: Water to Undeath
     { spell = 17571, product = 13452, skill = 280, source = "item", item = 13491, mats = { { 13465, 2 }, { 13466, 2 }, { 8925, 1 } } }, -- Elixir of the Mongoose
-    { spell = 1250786, product = 250337, skill = 280, source = "item", item = 250373, mats = { { 13463, 4 }, { 13465, 2 }, { 18256, 1 } } }, -- Elixir of the Owl
+    { spell = 1250786, product = 250337, skill = 280, source = "item", item = 250373, mats = { { 13463, 3 }, { 13465, 2 }, { 8925, 1 } } }, -- Elixir of the Owl
     { spell = 17570, product = 13455, skill = 280, source = "item", item = 13490, mats = { { 13423, 3 }, { 10620, 1 }, { 8925, 1 } } }, -- Greater Stoneshield Potion
-    { spell = 1251747, product = 250949, skill = 280, source = "item", item = 250993, mats = { { 13463, 3 }, { 8838, 1 }, { 18256, 1 } } }, -- Major Mender's Potion
+    { spell = 1251747, product = 250949, skill = 280, source = "item", item = 250993, mats = { { 13463, 2 }, { 8838, 1 }, { 8925, 1 } } }, -- Major Mender's Potion
     { spell = 1251753, product = 250955, skill = 280, source = "item", item = 250999, mats = { { 8846, 2 }, { 13466, 2 }, { 18256, 1 } } }, -- Potion of Beast Slaying
     { spell = 1251752, product = 250954, skill = 280, source = "item", item = 250998, mats = { { 4625, 2 }, { 3819, 2 }, { 8925, 1 } } }, -- Potion of Elemental Purging
-    { spell = 1250792, product = 250343, skill = 285, source = "item", item = 250379, mats = { { 13464, 4 }, { 8838, 2 }, { 8925, 1 } } }, -- Elixir of Nature Power
-    { spell = 1250785, product = 250336, skill = 285, source = "item", item = 250372, mats = { { 13464, 3 }, { 13463, 2 }, { 8925, 1 } } }, -- Elixir of Wicked Regeneration
-    { spell = 17573, product = 13454, skill = 285, source = "item", item = 13493, mats = { { 13463, 3 }, { 13465, 1 }, { 8925, 1 } } }, -- Greater Arcane Elixir
+    { spell = 1250792, product = 250343, skill = 285, source = "item", item = 250379, mats = { { 13464, 3 }, { 8838, 1 }, { 8925, 1 } } }, -- Elixir of Nature Power
+    { spell = 1250785, product = 250336, skill = 285, source = "item", item = 250372, mats = { { 13464, 3 }, { 13463, 1 }, { 8925, 1 } } }, -- Elixir of Wicked Regeneration
+    { spell = 17573, product = 13454, skill = 285, source = "item", item = 13493, mats = { { 13463, 2 }, { 13465, 1 }, { 8925, 1 } } }, -- Greater Arcane Elixir
     { spell = 24367, product = 20008, skill = 285, source = "item", item = 20013, mats = { { 13467, 2 }, { 13465, 2 }, { 10286, 2 }, { 8925, 1 } } }, -- Living Action Potion
-    { spell = 1251734, product = 250937, skill = 285, source = "item", item = 250981, mats = { { 13463, 2 }, { 13465, 1 }, { 18256, 1 } } }, -- Major Spellblasting Potion
+    { spell = 1251734, product = 250937, skill = 285, source = "item", item = 250981, mats = { { 13463, 2 }, { 13465, 1 }, { 8925, 1 } } }, -- Major Spellblasting Potion
     { spell = 17572, product = 13462, skill = 285, source = "item", item = 13492, mats = { { 13467, 2 }, { 13466, 2 }, { 8925, 1 } } }, -- Purification Potion
     { spell = 17577, product = 13461, skill = 290, source = "item", item = 13497, mats = { { 11176, 1 }, { 13463, 1 }, { 8925, 1 } } }, -- Greater Arcane Protection Potion
     { spell = 17574, product = 13457, skill = 290, source = "item", item = 13494, mats = { { 7068, 1 }, { 13463, 1 }, { 8925, 1 } } }, -- Greater Fire Protection Potion
     { spell = 17575, product = 13456, skill = 290, source = "item", item = 13495, mats = { { 7070, 1 }, { 13463, 1 }, { 8925, 1 } } }, -- Greater Frost Protection Potion
     { spell = 17576, product = 13458, skill = 290, source = "item", item = 13496, mats = { { 7067, 1 }, { 13463, 1 }, { 8925, 1 } } }, -- Greater Nature Protection Potion
     { spell = 17578, product = 13459, skill = 290, source = "item", item = 13499, mats = { { 3824, 1 }, { 13463, 1 }, { 8925, 1 } } }, -- Greater Shadow Protection Potion
-    { spell = 1251740, product = 250943, skill = 290, source = "item", item = 250987, mats = { { 13466, 3 }, { 8839, 2 }, { 18256, 1 } } }, -- Major Frenzy Potion
+    { spell = 1251740, product = 250943, skill = 290, source = "item", item = 250987, mats = { { 13466, 2 }, { 8839, 2 }, { 8925, 1 } } }, -- Major Frenzy Potion
     { spell = 24368, product = 20004, skill = 290, source = "item", item = 20014, mats = { { 8846, 1 }, { 13466, 2 }, { 8925, 1 } } }, -- Major Troll's Blood Elixir
-    { spell = 17580, product = 13444, skill = 295, source = "item", item = 13501, mats = { { 13463, 3 }, { 13467, 2 }, { 8925, 1 } } }, -- Major Mana Potion
+    { spell = 17580, product = 13444, skill = 295, source = "item", item = 13501, mats = { { 13463, 2 }, { 13467, 1 }, { 8925, 1 } } }, -- Major Mana Potion
     { spell = 17632, product = 13503, skill = 275, source = "item", item = 13517, mats = { { 7078, 8 }, { 7076, 8 }, { 7082, 8 }, { 7080, 8 }, { 12803, 8 }, { 9262, 2 }, { 13468, 4 } } }, -- Alchemist's Stone
     { spell = 1263078, product = 279990, skill = 300, source = "item", item = 273112, mats = { { 273125, 1 }, { 8925, 1 }, { 13463, 2 } } }, -- Alchemy Laboratory
-    { spell = 1250800, product = 250351, skill = 300, source = "item", item = 250387, mats = { { 8846, 3 }, { 8839, 1 }, { 8925, 1 } } }, -- Elixir of the Grizzly
-    { spell = 17638, product = 13513, skill = 300, source = "item", item = 13522, mats = { { 13467, 30 }, { 13465, 10 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of Chromatic Resistance
-    { spell = 17636, product = 13511, skill = 300, source = "item", item = 13520, mats = { { 13463, 30 }, { 13467, 10 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of Distilled Wisdom
+    { spell = 1250800, product = 250351, skill = 300, source = "item", item = 250387, mats = { { 8846, 2 }, { 8839, 1 }, { 8925, 1 } } }, -- Elixir of the Grizzly
+    { spell = 17638, product = 13513, skill = 300, source = "item", item = 13522, mats = { { 13467, 20 }, { 13465, 6 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of Chromatic Resistance
+    { spell = 17636, product = 13511, skill = 300, source = "item", item = 13520, mats = { { 13463, 20 }, { 13467, 6 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of Distilled Wisdom
     { spell = 1293559, product = 274273, skill = 300, source = "item", item = 274277, mats = { { 248822, 1 }, { 248821, 12 }, { 13464, 9 }, { 18256, 1 } } }, -- Flask of Natural Accuracy
     { spell = 1293560, product = 274274, skill = 300, source = "item", item = 274278, mats = { { 248822, 1 }, { 248821, 18 }, { 13465, 6 }, { 18256, 1 } } }, -- Flask of Natural Aggression
     { spell = 1293561, product = 274275, skill = 300, source = "item", item = 274279, mats = { { 248822, 1 }, { 248823, 12 }, { 13463, 9 }, { 18256, 1 } } }, -- Flask of Natural Precision
     { spell = 1293562, product = 274276, skill = 300, source = "item", item = 274280, mats = { { 248822, 1 }, { 248823, 18 }, { 13467, 6 }, { 18256, 1 } } }, -- Flask of Natural Swiftness
     { spell = 17634, product = 13506, skill = 300, source = "item", item = 13518, mats = { { 13423, 30 }, { 13465, 10 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of Petrification
-    { spell = 17637, product = 13512, skill = 300, source = "item", item = 13521, mats = { { 13463, 30 }, { 13465, 10 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of Supreme Power
-    { spell = 17635, product = 13510, skill = 300, source = "item", item = 13519, mats = { { 8846, 30 }, { 13423, 10 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of the Titans
+    { spell = 17637, product = 13512, skill = 300, source = "item", item = 13521, mats = { { 13463, 20 }, { 13465, 6 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of Supreme Power
+    { spell = 17635, product = 13510, skill = 300, source = "item", item = 13519, mats = { { 8846, 20 }, { 13423, 6 }, { 13468, 1 }, { 8925, 1 } } }, -- Flask of the Titans
     { spell = 22732, product = 18253, skill = 300, source = "item", item = 18257, mats = { { 10286, 1 }, { 13464, 4 }, { 13463, 4 }, { 18256, 1 } } }, -- Major Rejuvenation Potion
     { spell = 25146, product = 7068, skill = 300, source = "item", item = 20761, mats = { { 7077, 1 } }, makes = 3 }, -- Transmute: Elemental Fire
     { spell = 24266, product = 19931, skill = 315, source = "unknown", mats = { { 12938, 1 }, { 19943, 1 }, { 12804, 6 }, { 13468, 1 } }, makes = 3 }, -- Gurubashi Mojo Madness

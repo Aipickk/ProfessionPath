@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Alchemy")
--- Copied without changes from AlchemyAssistant 1.1.2 (Locales/NamesFR.lua): do not edit here.
+-- Copied without changes from AlchemyAssistant 1.1.3 (Locales/NamesFR.lua): do not edit here.
 
 if GetLocale() ~= "frFR" then return end
 

@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Alchemy")
--- Copied without changes from AlchemyAssistant 1.1.2 (CampData.lua): do not edit here.
+-- Copied without changes from AlchemyAssistant 1.1.3 (CampData.lua): do not edit here.
 
 -- Camp objects of Alchemy in WoW Forever, for the "Camp" tab (Camp.lua).
 -- From Wowhead's WoW Forever database (10 December 2026).

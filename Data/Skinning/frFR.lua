@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Skinning")
--- Copied without changes from SkinningAssistant 1.1.9 (Locales/frFR.lua): do not edit here.
+-- Copied without changes from SkinningAssistant 1.1.10 (Locales/frFR.lua): do not edit here.
 
 if GetLocale() ~= "frFR" then return end
 

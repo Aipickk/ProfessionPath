@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Alchemy (data of Alchemy Assistant 1.1.3): reagents updated for Blizzard's 11 December 2026 hotfixes. 26 recipes ask for fewer herbs (the four flasks: 20 main herbs instead of 30 and 6 instead of 10 for the second one), five elixirs and potions use a Crystal Vial instead of an Imbued Vial, and the Superior Mana Potions of the 260-270 step need 10 Sungrass and 10 Blindweed instead of 20.
+- Skinning (data of Skinning Assistant 1.1.10): the Frayfeather Patriarch (Feralas, 225-250) and the Ravasaur Hunter (Un'Goro Crater, 250-300) are added to the places to skin.
+
 ## 1.0.0
 
 - First version: the 12 professions in one window.

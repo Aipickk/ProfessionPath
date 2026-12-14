@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Skinning")
--- Copied without changes from SkinningAssistant 1.1.9 (Locales/MobNamesFR.lua): do not edit here.
+-- Copied without changes from SkinningAssistant 1.1.10 (Locales/MobNamesFR.lua): do not edit here.
 
 if GetLocale() ~= "frFR" then return end
 
@@ -290,6 +290,7 @@ ns.MOB_NAMES = {
     [5300] = "Hippogryphe Aigreplume",
     [5304] = "Cerf ailé Aigreplume",
     [5305] = "Tempêtueux Aigreplume",
+    [5306] = "Patriarche Aigreplume",
     [5317] = "Oracle Jademir",
     [5319] = "Gardien sylvestre Jademir",
     [5320] = "Gardien des marais Jademir",
@@ -323,6 +324,7 @@ ns.MOB_NAMES = {
     [6500] = "Diablosaure Rex",
     [6505] = "Ravasaure",
     [6506] = "Ravasaure coureur",
+    [6507] = "Ravasaure chasseur",
     [6508] = "Ravasaure peau-de-venin",
     [6513] = "Marteleur d'Un'Goro",
     [6514] = "Gorille d'Un'Goro",

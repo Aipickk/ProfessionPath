@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Skinning")
--- Copied without changes from SkinningAssistant 1.1.9 (Data.lua): do not edit here.
+-- Copied without changes from SkinningAssistant 1.1.10 (Data.lua): do not edit here.
 
 local FR = GetLocale() == "frFR"
 
@@ -21,7 +21,8 @@ ns.N = N
 --   label    : text key used before the zone list
 --   leather  : main material of the step (used for the step icon)
 --   spots    : where to go inside the zones, from WoW-Professions' Forever
---              guide (3 December 2026): text key, zone (area ID) and the
+--              guide (3 December 2026; Ravasaur Hunter and Frayfeather
+--              Patriarch added after a check on 14 December 2026): text key, zone (area ID) and the
 --              monsters (NPC IDs) to skin there
 ns.STEPS = {
     { min = 1,   max = 75,  label = "ZONES_STARTER", leather = 2934,
@@ -36,17 +37,17 @@ ns.STEPS = {
       zones = { N = { 357, 440, 47 } },
       spots = {
           { key = "SPOT_FERAL_CAVE",  zone = 357, mobs = { 5292, 5295, 5293 } },
-          { key = "SPOT_FERAL_HIPPO", zone = 357, mobs = { 5300, 5304, 5305 } },
+          { key = "SPOT_FERAL_HIPPO", zone = 357, mobs = { 5300, 5304, 5305, 5306 } },
       } },
     { min = 250, max = 275, leather = 4304,
       zones = { N = { 490, 361 } },
       spots = {
-          { key = "SPOT_UNGORO_RAPTORS", zone = 490, mobs = { 6505, 6506, 6508 } },
+          { key = "SPOT_UNGORO_RAPTORS", zone = 490, mobs = { 6505, 6506, 6507, 6508 } },
       } },
     { min = 275, max = 300, leather = 8170,
       zones = { N = { 490, 618, 1377, 139, 616 } },
       spots = {
-          { key = "SPOT_UNGORO_RAPTORS", zone = 490, mobs = { 6505, 6506, 6508 } },
+          { key = "SPOT_UNGORO_RAPTORS", zone = 490, mobs = { 6505, 6506, 6507, 6508 } },
           { key = "SPOT_UNGORO_DINOS",   zone = 490, mobs = { 9164, 9167 } },
       } },
 }

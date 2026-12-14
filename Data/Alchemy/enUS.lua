@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Alchemy")
--- Copied without changes from AlchemyAssistant 1.1.2 (Locales/enUS.lua): do not edit here.
+-- Copied without changes from AlchemyAssistant 1.1.3 (Locales/enUS.lua): do not edit here.
 
 -- English strings. They are also the fallback for every other language.
 local L = {}

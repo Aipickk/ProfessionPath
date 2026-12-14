@@ -1,6 +1,6 @@
 local _, PP = ...
 local ns = PP.Profession("Skinning")
--- Copied without changes from SkinningAssistant 1.1.9 (Locales/enUS.lua): do not edit here.
+-- Copied without changes from SkinningAssistant 1.1.10 (Locales/enUS.lua): do not edit here.
 
 -- English strings. They are also the fallback for every other language.
 local L = {}
